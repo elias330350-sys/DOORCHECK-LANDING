@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DoorCheck – Choose Language</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f9;
+      color: #333;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    h1 {
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-block;
+      margin: 10px;
+      padding: 15px 30px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 18px;
+      color: white;
+    }
+    .btn-en {
+      background: #22c55e;
+    }
+    .btn-ar {
+      background: #0ea5e9;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h1>DoorCheck — Housing Reviews</h1>
+  <p>Choose your language to start the anonymous survey. Your answers help others <em>know before they move</em>.</p>
+  <div>
+    <a class="btn btn-en" href="https://docs.google.com/forms/d/e/1FAIpQLSd1oK8GVCodWFi5Pw3huUFSs_R1_K6ZzYo_7eCFc2PPft_wOw/viewform" target="_blank">Start in English</a>
+    <a class="btn btn-ar" href="https://docs.google.com/forms/d/e/1FAIpQLScm10LjPBBe7QTNlIX8MnfxQ5uGcPuABCu6lVLby-ms1fKLSw/viewform" target="_blank">ابدأ بالعربية</a>
+  </div>
+  <footer>
+    © <span id="year"></span> DoorCheck. All rights reserved.
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
